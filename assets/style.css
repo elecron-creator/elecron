@@ -106,3 +106,5 @@ section[id]{scroll-margin-top:68px}
 .contact .card:hover{box-shadow:none}
 .btn{transition:background .2s ease,transform .2s ease}.btn:hover{transform:translateY(-2px)}
 @media (prefers-reduced-motion:reduce){.water,.water svg,.hero .wrap>*{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+.contact .card .lbl{display:block;color:#9CC4E8;font-size:.82rem;margin-top:12px}
+.contact .card h3+p .lbl{margin-top:4px}
